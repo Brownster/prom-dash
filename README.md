@@ -2,8 +2,7 @@
 
 Customer-facing dashboard for Genesys Cloud metrics stored in Prometheus.
 
-![Build](https://img.shields.io/badge/build-passing-brightgreen)
-![License](https://img.shields.io/badge/license-MIT-blue)
+![Status](https://img.shields.io/badge/status-in%20development-yellow)
 
 ## Structure
 
@@ -53,6 +52,10 @@ npm run build
 ```bash
 go run ./cmd/server
 ```
+
+## License
+
+Proprietary (company internal).
 
 ### Backend
 
