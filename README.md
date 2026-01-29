@@ -37,6 +37,14 @@ npm run dev
 
 The Vite dev server proxies API requests to `http://localhost:8080`.
 
+## Git Hooks
+
+Enable the local pre-commit hook (runs Go tests + frontend build):
+
+```bash
+git config core.hooksPath .githooks
+```
+
 ## Deployment
 
 1) Build the frontend:
