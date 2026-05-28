@@ -1,0 +1,10 @@
+config.yaml
+/server
+/prom-dash-linux-*
+
+frontend/dist/
+frontend/node_modules/
+
+docs/genesyscloud.txt
+
+.DS_Store
