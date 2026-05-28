@@ -55,7 +55,7 @@ export default function DashboardLayout() {
                 </p>
               </div>
               <div className="rounded-2xl border border-slate-200/70 bg-white px-4 py-3 text-sm text-muted">
-                Updated every 5 minutes
+                Live Prometheus data
               </div>
             </div>
           </div>

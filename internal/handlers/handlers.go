@@ -4,6 +4,7 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
+	"log"
 	"net/http"
 	"strconv"
 	"time"
@@ -13,8 +14,10 @@ import (
 )
 
 const (
-	billingUsageQuery = "genesys_cloud_trusteebilling_usage_quantity"
-	billingLimitQuery = "genesys_cloud_trusteebilling_prepay_quantity"
+	billingUsageQuery        = "genesys_cloud_trusteebilling_usage_quantity"
+	billingLimitQuery        = "genesys_cloud_trusteebilling_prepay_quantity"
+	billingOveragePriceQuery = "genesys_cloud_trusteebilling_overage_price"
+	billingOverviewQuery     = "genesys_cloud_trusteebilling_overview"
 )
 
 type PrometheusQuerier interface {
@@ -30,39 +33,58 @@ type TokenUsageResponse struct {
 	Summary   TokenUsageSummary `json:"summary"`
 	Locations []LocationUsage   `json:"locations"`
 	UsageOnly []LocationUsage   `json:"usageOnly"`
+	Overview  BillingOverview   `json:"overview"`
 }
 
 type TokenUsageSummary struct {
-	TotalUsage      float64 `json:"totalUsage"`
-	TotalLimit      float64 `json:"totalLimit"`
-	CapacityUsed    float64 `json:"capacityUsed"`
-	ActiveLocations int     `json:"activeLocations"`
-	UsageOnlyItems  int     `json:"usageOnlyItems"`
+	TotalUsage            float64 `json:"totalUsage"`
+	TotalLimit            float64 `json:"totalLimit"`
+	CapacityUsed          float64 `json:"capacityUsed"`
+	ActiveLocations       int     `json:"activeLocations"`
+	UsageOnlyItems        int     `json:"usageOnlyItems"`
+	EstimatedOverageCost  float64 `json:"estimatedOverageCost"`
+	ItemsNeedingAttention int     `json:"itemsNeedingAttention"`
 }
 
 type LocationUsage struct {
-	Location    string  `json:"location"`
-	Product     string  `json:"product"`
-	Unit        string  `json:"unit"`
-	Grouping    string  `json:"grouping"`
-	Usage       float64 `json:"usage"`
-	Limit       float64 `json:"limit"`
-	Utilization float64 `json:"utilization"`
-	Status      string  `json:"status"`
+	ID                   string  `json:"id"`
+	Location             string  `json:"location"`
+	Product              string  `json:"product"`
+	Unit                 string  `json:"unit"`
+	Grouping             string  `json:"grouping"`
+	PartNumber           string  `json:"partNumber"`
+	Usage                float64 `json:"usage"`
+	Limit                float64 `json:"limit"`
+	Utilization          float64 `json:"utilization"`
+	OverageUnitPrice     float64 `json:"overageUnitPrice"`
+	EstimatedOverageCost float64 `json:"estimatedOverageCost"`
+	Status               string  `json:"status"`
+}
+
+type BillingOverview struct {
+	Currency               string `json:"currency"`
+	BillingPeriodStartDate string `json:"billingPeriodStartDate"`
+	BillingPeriodEndDate   string `json:"billingPeriodEndDate"`
+	SubscriptionType       string `json:"subscriptionType"`
 }
 
 type OveragesResponse struct {
-	ActiveIncidents int       `json:"activeIncidents"`
-	Incidents       []Overage `json:"incidents"`
+	ActiveIncidents      int             `json:"activeIncidents"`
+	EstimatedOverageCost float64         `json:"estimatedOverageCost"`
+	Overview             BillingOverview `json:"overview"`
+	Incidents            []Overage       `json:"incidents"`
 }
 
 type Overage struct {
-	Location string  `json:"location"`
-	Product  string  `json:"product"`
-	Unit     string  `json:"unit"`
-	Usage    float64 `json:"usage"`
-	Limit    float64 `json:"limit"`
-	Value    float64 `json:"value"`
+	ID                   string  `json:"id"`
+	Location             string  `json:"location"`
+	Product              string  `json:"product"`
+	Unit                 string  `json:"unit"`
+	Usage                float64 `json:"usage"`
+	Limit                float64 `json:"limit"`
+	Value                float64 `json:"value"`
+	OverageUnitPrice     float64 `json:"overageUnitPrice"`
+	EstimatedOverageCost float64 `json:"estimatedOverageCost"`
 }
 
 func New(prom PrometheusQuerier, cfg *config.Config) *Handler {
@@ -88,22 +110,29 @@ func (h *Handler) TokenUsage(w http.ResponseWriter, r *http.Request) {
 
 	usageResult, err := h.prom.Query(ctx, billingUsageQuery)
 	if err != nil {
-		http.Error(w, err.Error(), http.StatusInternalServerError)
+		writeServerError(w, "query billing usage", err)
 		return
 	}
 
 	limitResult, err := h.prom.Query(ctx, billingLimitQuery)
 	if err != nil {
-		http.Error(w, err.Error(), http.StatusInternalServerError)
+		writeServerError(w, "query billing limits", err)
 		return
 	}
 
-	response, err := buildTokenUsageResponse(usageResult, limitResult)
+	priceResult, err := h.prom.Query(ctx, billingOveragePriceQuery)
 	if err != nil {
-		http.Error(w, err.Error(), http.StatusInternalServerError)
+		writeServerError(w, "query billing prices", err)
 		return
 	}
 
+	overviewResult, err := h.prom.Query(ctx, billingOverviewQuery)
+	if err != nil {
+		writeServerError(w, "query billing overview", err)
+		return
+	}
+
+	response := buildTokenUsageResponse(usageResult, limitResult, priceResult, overviewResult)
 	w.Header().Set("Content-Type", "application/json")
 	json.NewEncoder(w).Encode(response)
 }
@@ -115,27 +144,34 @@ func (h *Handler) Overages(w http.ResponseWriter, r *http.Request) {
 
 	usageResult, err := h.prom.Query(ctx, billingUsageQuery)
 	if err != nil {
-		http.Error(w, err.Error(), http.StatusInternalServerError)
+		writeServerError(w, "query billing usage", err)
 		return
 	}
 
 	limitResult, err := h.prom.Query(ctx, billingLimitQuery)
 	if err != nil {
-		http.Error(w, err.Error(), http.StatusInternalServerError)
+		writeServerError(w, "query billing limits", err)
 		return
 	}
 
-	response, err := buildOveragesResponse(usageResult, limitResult)
+	priceResult, err := h.prom.Query(ctx, billingOveragePriceQuery)
 	if err != nil {
-		http.Error(w, err.Error(), http.StatusInternalServerError)
+		writeServerError(w, "query billing prices", err)
 		return
 	}
 
+	overviewResult, err := h.prom.Query(ctx, billingOverviewQuery)
+	if err != nil {
+		writeServerError(w, "query billing overview", err)
+		return
+	}
+
+	response := buildOveragesResponse(usageResult, limitResult, priceResult, overviewResult)
 	w.Header().Set("Content-Type", "application/json")
 	json.NewEncoder(w).Encode(response)
 }
 
-func buildTokenUsageResponse(usageResult, limitResult *prometheus.QueryResult) (*TokenUsageResponse, error) {
+func buildTokenUsageResponse(usageResult, limitResult, priceResult, overviewResult *prometheus.QueryResult) *TokenUsageResponse {
 	limits := make(map[string]float64)
 	for _, item := range limitResult.Data.Result {
 		key := metricKey(item)
@@ -144,12 +180,16 @@ func buildTokenUsageResponse(usageResult, limitResult *prometheus.QueryResult) (
 		}
 		value, err := metricFloat(item)
 		if err != nil {
-			return nil, err
+			log.Printf("skipping malformed billing limit series: %v", err)
+			continue
 		}
 		limits[key] = value
 	}
 
-	response := &TokenUsageResponse{}
+	prices := buildFloatMap(priceResult, "billing price")
+	response := &TokenUsageResponse{
+		Overview: buildBillingOverview(overviewResult),
+	}
 	for _, item := range usageResult.Data.Result {
 		key := metricKey(item)
 		if key == "" {
@@ -157,7 +197,8 @@ func buildTokenUsageResponse(usageResult, limitResult *prometheus.QueryResult) (
 		}
 		usage, err := metricFloat(item)
 		if err != nil {
-			return nil, err
+			log.Printf("skipping malformed billing usage series: %v", err)
+			continue
 		}
 		limit := limits[key]
 		utilization := 0.0
@@ -165,16 +206,23 @@ func buildTokenUsageResponse(usageResult, limitResult *prometheus.QueryResult) (
 			utilization = usage / limit * 100
 		}
 		product := metricProduct(item)
+		overageQuantity := maxFloat(usage-limit, 0)
+		overagePrice := prices[key]
+		estimatedOverageCost := overageQuantity * overagePrice
 
 		row := LocationUsage{
-			Location:    product,
-			Product:     product,
-			Unit:        item.Metric["unitOfMeasureType"],
-			Grouping:    item.Metric["grouping"],
-			Usage:       usage,
-			Limit:       limit,
-			Utilization: utilization,
-			Status:      utilizationStatus(utilization),
+			ID:                   key,
+			Location:             product,
+			Product:              product,
+			Unit:                 item.Metric["unitOfMeasureType"],
+			Grouping:             item.Metric["grouping"],
+			PartNumber:           item.Metric["partNumber"],
+			Usage:                usage,
+			Limit:                limit,
+			Utilization:          utilization,
+			OverageUnitPrice:     overagePrice,
+			EstimatedOverageCost: estimatedOverageCost,
+			Status:               utilizationStatus(utilization),
 		}
 
 		if limit <= 0 {
@@ -184,6 +232,10 @@ func buildTokenUsageResponse(usageResult, limitResult *prometheus.QueryResult) (
 			response.Locations = append(response.Locations, row)
 			response.Summary.TotalUsage += usage
 			response.Summary.TotalLimit += limit
+			response.Summary.EstimatedOverageCost += estimatedOverageCost
+			if usage > limit {
+				response.Summary.ItemsNeedingAttention++
+			}
 		}
 	}
 
@@ -193,10 +245,10 @@ func buildTokenUsageResponse(usageResult, limitResult *prometheus.QueryResult) (
 		response.Summary.CapacityUsed = response.Summary.TotalUsage / response.Summary.TotalLimit * 100
 	}
 
-	return response, nil
+	return response
 }
 
-func buildOveragesResponse(usageResult, limitResult *prometheus.QueryResult) (*OveragesResponse, error) {
+func buildOveragesResponse(usageResult, limitResult, priceResult, overviewResult *prometheus.QueryResult) *OveragesResponse {
 	limits := make(map[string]float64)
 	for _, item := range limitResult.Data.Result {
 		key := metricKey(item)
@@ -205,12 +257,16 @@ func buildOveragesResponse(usageResult, limitResult *prometheus.QueryResult) (*O
 		}
 		value, err := metricFloat(item)
 		if err != nil {
-			return nil, err
+			log.Printf("skipping malformed billing limit series: %v", err)
+			continue
 		}
 		limits[key] = value
 	}
 
-	response := &OveragesResponse{}
+	prices := buildFloatMap(priceResult, "billing price")
+	response := &OveragesResponse{
+		Overview: buildBillingOverview(overviewResult),
+	}
 	for _, item := range usageResult.Data.Result {
 		key := metricKey(item)
 		if key == "" {
@@ -218,25 +274,33 @@ func buildOveragesResponse(usageResult, limitResult *prometheus.QueryResult) (*O
 		}
 		usage, err := metricFloat(item)
 		if err != nil {
-			return nil, err
+			log.Printf("skipping malformed billing usage series: %v", err)
+			continue
 		}
 		limit := limits[key]
 		if limit <= 0 || usage <= limit {
 			continue
 		}
 		product := metricProduct(item)
+		overageQuantity := usage - limit
+		overagePrice := prices[key]
+		estimatedOverageCost := overageQuantity * overagePrice
 		response.Incidents = append(response.Incidents, Overage{
-			Location: product,
-			Product:  product,
-			Unit:     item.Metric["unitOfMeasureType"],
-			Usage:    usage,
-			Limit:    limit,
-			Value:    usage - limit,
+			ID:                   key,
+			Location:             product,
+			Product:              product,
+			Unit:                 item.Metric["unitOfMeasureType"],
+			Usage:                usage,
+			Limit:                limit,
+			Value:                overageQuantity,
+			OverageUnitPrice:     overagePrice,
+			EstimatedOverageCost: estimatedOverageCost,
 		})
+		response.EstimatedOverageCost += estimatedOverageCost
 	}
 	response.ActiveIncidents = len(response.Incidents)
 
-	return response, nil
+	return response
 }
 
 func metricLocation(item prometheus.MetricValue) string {
@@ -258,7 +322,7 @@ func metricKey(item prometheus.MetricValue) string {
 	if product == "" {
 		return ""
 	}
-	return product + "|" + item.Metric["grouping"] + "|" + item.Metric["unitOfMeasureType"]
+	return product + "|" + item.Metric["grouping"] + "|" + item.Metric["unitOfMeasureType"] + "|" + item.Metric["partNumber"] + "|" + item.Metric["bundleQuantity"]
 }
 
 func metricFloat(item prometheus.MetricValue) (float64, error) {
@@ -274,6 +338,48 @@ func metricFloat(item prometheus.MetricValue) (float64, error) {
 	default:
 		return 0, fmt.Errorf("unexpected prometheus value type %T", value)
 	}
+}
+
+func buildFloatMap(result *prometheus.QueryResult, label string) map[string]float64 {
+	values := make(map[string]float64)
+	for _, item := range result.Data.Result {
+		key := metricKey(item)
+		if key == "" {
+			continue
+		}
+		value, err := metricFloat(item)
+		if err != nil {
+			log.Printf("skipping malformed %s series: %v", label, err)
+			continue
+		}
+		values[key] = value
+	}
+	return values
+}
+
+func buildBillingOverview(result *prometheus.QueryResult) BillingOverview {
+	if len(result.Data.Result) == 0 {
+		return BillingOverview{}
+	}
+	metric := result.Data.Result[0].Metric
+	return BillingOverview{
+		Currency:               metric["currency"],
+		BillingPeriodStartDate: metric["billingPeriodStartDate"],
+		BillingPeriodEndDate:   metric["billingPeriodEndDate"],
+		SubscriptionType:       metric["subscriptionType"],
+	}
+}
+
+func writeServerError(w http.ResponseWriter, operation string, err error) {
+	log.Printf("%s: %v", operation, err)
+	http.Error(w, "Could not load billing data", http.StatusInternalServerError)
+}
+
+func maxFloat(a, b float64) float64 {
+	if a > b {
+		return a
+	}
+	return b
 }
 
 func utilizationStatus(utilization float64) string {

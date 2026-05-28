@@ -3,16 +3,34 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { AlertCircle, CheckCircle2, RefreshCw } from 'lucide-react';
 import { Alert, AlertDescription } from '@/components/ui/alert';
 
-const numberFormatter = new Intl.NumberFormat();
+const numberFormatter = new Intl.NumberFormat(undefined, { notation: 'compact', maximumFractionDigits: 1 });
 
 function formatNumber(value) {
-  return numberFormatter.format(Math.round(value || 0));
+  return numberFormatter.format(value || 0);
+}
+
+function formatMoney(value, currency = 'EUR') {
+  return new Intl.NumberFormat(undefined, {
+    style: 'currency',
+    currency: currency || 'EUR',
+    maximumFractionDigits: 0,
+  }).format(value || 0);
+}
+
+function formatBillingPeriod(overview) {
+  if (!overview?.billingPeriodStartDate || !overview?.billingPeriodEndDate) return 'Current billing period';
+  const start = new Date(overview.billingPeriodStartDate.replace(' ', 'T'));
+  const end = new Date(overview.billingPeriodEndDate.replace(' ', 'T'));
+  if (Number.isNaN(start.getTime()) || Number.isNaN(end.getTime())) return 'Current billing period';
+  const formatter = new Intl.DateTimeFormat(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
+  return `${formatter.format(start)} - ${formatter.format(end)}`;
 }
 
 export default function Overages() {
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const [lastUpdated, setLastUpdated] = useState(null);
 
   const fetchOverages = async () => {
     try {
@@ -20,6 +38,7 @@ export default function Overages() {
       const response = await fetch('/api/metrics/overages');
       if (!response.ok) throw new Error('Could not load items needing attention');
       setData(await response.json());
+      setLastUpdated(new Date());
       setError(null);
     } catch (err) {
       setError(err.message);
@@ -33,9 +52,25 @@ export default function Overages() {
   }, []);
 
   const incidents = data?.incidents ?? [];
+  const overview = data?.overview ?? {};
 
   return (
     <div className="space-y-6">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="text-sm text-muted">
+          <span className="font-medium text-ink">{formatBillingPeriod(overview)}</span>
+          {lastUpdated && <span className="ml-3">Last updated {lastUpdated.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}</span>}
+        </div>
+        <button
+          type="button"
+          onClick={fetchOverages}
+          className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-ink transition hover:bg-slate-50"
+        >
+          <RefreshCw className="h-4 w-4" />
+          Refresh
+        </button>
+      </div>
+
       {error && (
         <Alert variant="destructive" className="flex items-start gap-3">
           <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" />
@@ -56,13 +91,13 @@ export default function Overages() {
       <div className="grid gap-4 md:grid-cols-3">
         <Card>
           <CardHeader className="pb-2">
-            <CardTitle className="text-sm font-medium text-muted">Need Attention</CardTitle>
+            <CardTitle className="text-sm font-medium text-muted">Possible Extra Cost</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="text-2xl font-semibold text-red-600">
-              {loading ? '...' : data?.activeIncidents ?? 0}
+              {loading ? '...' : formatMoney(data?.estimatedOverageCost, overview.currency)}
             </div>
-            <p className="mt-1 text-xs text-muted">may create extra cost</p>
+            <p className="mt-1 text-xs text-muted">this billing period</p>
           </CardContent>
         </Card>
         <Card>
@@ -100,7 +135,7 @@ export default function Overages() {
             <div className="space-y-3">
               {incidents.map((incident) => (
                 <div
-                  key={incident.location}
+                  key={incident.id || incident.location}
                   className="flex items-center justify-between rounded-xl border border-red-100 bg-red-50/70 px-4 py-3"
                 >
                   <div>
@@ -109,8 +144,9 @@ export default function Overages() {
                       Used {formatNumber(incident.usage)} of {formatNumber(incident.limit)} included
                     </p>
                   </div>
-                  <div className="text-lg font-semibold text-red-700">
-                    {formatNumber(incident.value)}
+                  <div className="text-right text-lg font-semibold text-red-700">
+                    <div>{formatMoney(incident.estimatedOverageCost, overview.currency)}</div>
+                    <div className="text-xs font-medium text-red-600">{formatNumber(incident.value)} over</div>
                   </div>
                 </div>
               ))}

@@ -12,10 +12,10 @@ import {
 import { AlertCircle, RefreshCw } from 'lucide-react';
 import { Alert, AlertDescription } from '@/components/ui/alert';
 
-const numberFormatter = new Intl.NumberFormat();
+const numberFormatter = new Intl.NumberFormat(undefined, { notation: 'compact', maximumFractionDigits: 1 });
 
 function formatNumber(value) {
-  return numberFormatter.format(Math.round(value || 0));
+  return numberFormatter.format(value || 0);
 }
 
 function formatPercent(value) {
@@ -44,10 +44,20 @@ function statusLabel(status) {
   }
 }
 
+function formatBillingPeriod(overview) {
+  if (!overview?.billingPeriodStartDate || !overview?.billingPeriodEndDate) return 'Current billing period';
+  const start = new Date(overview.billingPeriodStartDate.replace(' ', 'T'));
+  const end = new Date(overview.billingPeriodEndDate.replace(' ', 'T'));
+  if (Number.isNaN(start.getTime()) || Number.isNaN(end.getTime())) return 'Current billing period';
+  const formatter = new Intl.DateTimeFormat(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
+  return `${formatter.format(start)} - ${formatter.format(end)}`;
+}
+
 export default function Usage() {
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const [lastUpdated, setLastUpdated] = useState(null);
 
   const fetchUsage = async () => {
     try {
@@ -55,6 +65,7 @@ export default function Usage() {
       const response = await fetch('/api/metrics/token-usage');
       if (!response.ok) throw new Error('Could not load billing usage');
       setData(await response.json());
+      setLastUpdated(new Date());
       setError(null);
     } catch (err) {
       setError(err.message);
@@ -72,12 +83,28 @@ export default function Usage() {
   const allItems = [...locations, ...usageOnly];
   const sortedLocations = [...locations].sort((a, b) => b.utilization - a.utilization);
   const summary = data?.summary ?? {};
+  const overview = data?.overview ?? {};
   const itemsInUse = allItems.filter((row) => row.usage > 0).length;
   const includedItems = locations.filter((row) => row.limit > 0).length;
   const highestUsage = locations.reduce((highest, row) => Math.max(highest, row.utilization || 0), 0);
 
   return (
     <div className="space-y-6">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="text-sm text-muted">
+          <span className="font-medium text-ink">{formatBillingPeriod(overview)}</span>
+          {lastUpdated && <span className="ml-3">Last updated {lastUpdated.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}</span>}
+        </div>
+        <button
+          type="button"
+          onClick={fetchUsage}
+          className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-ink transition hover:bg-slate-50"
+        >
+          <RefreshCw className="h-4 w-4" />
+          Refresh
+        </button>
+      </div>
+
       {error && (
         <Alert variant="destructive" className="flex items-start gap-3">
           <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" />
@@ -177,7 +204,7 @@ export default function Usage() {
                 </thead>
                 <tbody>
                   {usageOnly.map((row) => (
-                    <tr key={`${row.product}-${row.grouping}-${row.unit}`} className="border-b last:border-0">
+                    <tr key={row.id || `${row.product}-${row.grouping}-${row.unit}`} className="border-b last:border-0">
                       <td className="py-3 pr-4">{row.product || row.location}</td>
                       <td className="py-3 pr-4 text-right">{formatNumber(row.usage)}</td>
                       <td className="py-3 text-right">{row.unit || '-'}</td>
@@ -211,7 +238,7 @@ export default function Usage() {
               </thead>
               <tbody>
                 {sortedLocations.map((row) => (
-                  <tr key={row.location} className="border-b last:border-0">
+                  <tr key={row.id || row.location} className="border-b last:border-0">
                     <td className="py-3 pr-4">{row.product || row.location}</td>
                     <td className="py-3 pr-4 text-right">{formatNumber(row.usage)}</td>
                     <td className="py-3 pr-4 text-right">{formatNumber(row.limit)}</td>

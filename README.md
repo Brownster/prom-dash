@@ -29,8 +29,10 @@ The app expects these Prometheus metrics:
 
 - `genesys_cloud_trusteebilling_usage_quantity`
 - `genesys_cloud_trusteebilling_prepay_quantity`
+- `genesys_cloud_trusteebilling_overage_price`
+- `genesys_cloud_trusteebilling_overview`
 
-The dashboard compares current usage with included/prepay quantities and highlights billing items that are over their included amount. Items with usage but no included/prepay quantity are shown separately as usage-only items. A sample metric export is kept in `docs/billing.txt`.
+The dashboard compares current usage with included/prepay quantities, estimates extra cost from overage prices, and shows billing period context from the overview metric. Items with usage but no included/prepay quantity are shown separately as usage-only items. A sample metric export is kept in `docs/billing.txt`.
 
 ### Run Locally
 
