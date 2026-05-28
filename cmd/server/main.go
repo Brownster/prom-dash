@@ -7,6 +7,7 @@ import (
 	"net/http"
 	"os"
 	"os/signal"
+	"path/filepath"
 	"syscall"
 	"time"
 
@@ -18,13 +19,17 @@ import (
 func main() {
 	// Command line flags
 	configFile := flag.String("config", "config.yaml", "Path to config file")
-	port := flag.String("port", "8080", "Server port")
+	port := flag.String("port", "", "Server port override")
 	flag.Parse()
 
 	// Load configuration
 	cfg, err := config.Load(*configFile)
 	if err != nil {
 		log.Fatalf("Failed to load config: %v", err)
+	}
+	serverPort := cfg.Port
+	if *port != "" {
+		serverPort = *port
 	}
 
 	// Initialize Prometheus client
@@ -40,13 +45,14 @@ func main() {
 	mux.HandleFunc("/api/health", h.Health)
 	mux.HandleFunc("/api/metrics/token-usage", h.TokenUsage)
 	mux.HandleFunc("/api/metrics/overages", h.Overages)
+	mux.HandleFunc("/api/", http.NotFound)
 
 	// Serve static frontend assets
-	mux.Handle("/", http.FileServer(http.Dir("frontend/dist")))
+	mux.Handle("/", spaHandler("frontend/dist"))
 
 	// Start server
 	server := &http.Server{
-		Addr:         ":" + *port,
+		Addr:         ":" + serverPort,
 		Handler:      loggingMiddleware(mux),
 		ReadTimeout:  15 * time.Second,
 		WriteTimeout: 15 * time.Second,
@@ -81,5 +87,19 @@ func loggingMiddleware(next http.Handler) http.Handler {
 		start := time.Now()
 		next.ServeHTTP(w, r)
 		log.Printf("%s %s %s", r.Method, r.RequestURI, time.Since(start))
+	})
+}
+
+func spaHandler(distDir string) http.Handler {
+	fileServer := http.FileServer(http.Dir(distDir))
+
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		path := filepath.Join(distDir, filepath.Clean(r.URL.Path))
+		if info, err := os.Stat(path); err == nil && !info.IsDir() {
+			fileServer.ServeHTTP(w, r)
+			return
+		}
+
+		http.ServeFile(w, r, filepath.Join(distDir, "index.html"))
 	})
 }
