@@ -10,8 +10,6 @@ Customer-facing dashboard for Genesys Cloud metrics stored in Prometheus.
 - `internal` — Prometheus client, handlers, config
 - `frontend` — Vite + React UI with shadcn components
 
-## Development
-
 ## Getting Started
 
 ### Prerequisites
@@ -19,7 +17,22 @@ Customer-facing dashboard for Genesys Cloud metrics stored in Prometheus.
 - Go 1.21+
 - Node.js 18+
 
-### Run locally
+### Configure
+
+Copy the example config and update the Prometheus URL if needed:
+
+```bash
+cp config.example.yaml config.yaml
+```
+
+The app expects these Prometheus metrics:
+
+- `genesys_cloud_trusteebilling_usage_quantity`
+- `genesys_cloud_trusteebilling_prepay_quantity`
+
+The dashboard compares current usage with included/prepay quantities and highlights billing items that are over their included amount. Items with usage but no included/prepay quantity are shown separately as usage-only items. A sample metric export is kept in `docs/billing.txt`.
+
+### Run Locally
 
 1) Start the API server:
 
@@ -36,6 +49,16 @@ npm run dev
 ```
 
 The Vite dev server proxies API requests to `http://localhost:8080`.
+
+### Build And Test
+
+```bash
+go test ./...
+go build ./cmd/server
+cd frontend
+npm ci
+npm run build
+```
 
 ## Git Hooks
 
@@ -64,29 +87,3 @@ go run ./cmd/server
 ## License
 
 Proprietary (company internal).
-
-### Backend
-
-```bash
-go run ./cmd/server
-```
-
-### Frontend
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-The Vite dev server proxies API requests to `http://localhost:8080`.
-
-## Build
-
-```bash
-cd frontend
-npm install
-npm run build
-```
-
-The Go server serves `frontend/dist` in production.

@@ -1,0 +1,558 @@
+
+# HELP genesys_cloud_trusteebilling_enabled_product name of genesys cloud enabled product api
+# TYPE genesys_cloud_trusteebilling_enabled_product counter
+genesys_cloud_trusteebilling_enabled_product{product="ForceTurnStation"} 1
+genesys_cloud_trusteebilling_enabled_product{product="PureCloud3ConcurrentOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="PureCloudApiOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="PureCloudBYOCarrier"} 1
+genesys_cloud_trusteebilling_enabled_product{product="PureCloudCollaborateOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="PureCloudCommunicateOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="PureCloudCommunicateStandaloneOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="PureCloudDataStorageOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="PureCloudIVRBasic"} 1
+genesys_cloud_trusteebilling_enabled_product{product="PureVoice"} 1
+genesys_cloud_trusteebilling_enabled_product{product="SMS"} 1
+genesys_cloud_trusteebilling_enabled_product{product="WhatsApp"} 1
+genesys_cloud_trusteebilling_enabled_product{product="aiExperienceTokensOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="byocInternalImplementationOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="byotAAthenaOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="byotBPerTransactionAthenaOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="byotCPerMinuteAthenaOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="byotDAthenaOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="byotEAthenaOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="extendedVoiceTranscriptionAthenaOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="instagramInternalImplementationOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="messagingInternalImplementationOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="messagingMembersInternalImplementationOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="outboundEmailAthenaOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="predictiveEngagementInternalImplementationOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="smsInternalImplementationOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="voiceInternalImplementationOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="voiceMembersInternalImplementationOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="voiceMembersNrcMrcInternalImplementationOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="voiceTranscriptionFairUseAthenaOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="wallboardWallboardOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="whatsAppInternalImplementationOverage"} 1
+genesys_cloud_trusteebilling_enabled_product{product="whatsAppMembersInternalImplementationOverage"} 1
+# HELP genesys_cloud_trusteebilling_overage_price overage price of api resource
+# TYPE genesys_cloud_trusteebilling_overage_price counter
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="api",isCancellable="false",isThirdParty="false",name="Genesys Cloud API Resource Usage",partNumber="PC-170-NV-PCAPIOVER",unitOfMeasureType="request"} 6.2e-05
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="billable-app-concurrent-license",isCancellable="false",isThirdParty="false",name="Genesys Cloud CX 3 Concurrent",partNumber="PC-170-NV-USR3C",unitOfMeasureType="user"} 82.8
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="billable-app-usage-license",isCancellable="false",isThirdParty="false",name="Genesys Cloud Collaborate User",partNumber="PC-170-NV-USCOL",unitOfMeasureType="user"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="billable-app-usage-license",isCancellable="false",isThirdParty="false",name="Genesys Cloud Communicate User",partNumber="PC-170-NV-USCOM",unitOfMeasureType="user"} 6.16
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="billable-app-usage-license",isCancellable="true",isThirdParty="false",name="Genesys Cloud for Wallboard Device Charge",partNumber="PC-170-NV-PCWALLDC",unitOfMeasureType="user"} 9.24
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="device",isCancellable="false",isThirdParty="false",name="Genesys Cloud Communicate Stand-alone Phone",partNumber="PC-170-NV-USCOMSAP",unitOfMeasureType="phone"} 9.6
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="device",isCancellable="true",isThirdParty="false",name="Genesys Cloud Static WebRTC TURN Charge",partNumber="PC-170-NV-PCSTATURN",unitOfMeasureType="device"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="ivr",isCancellable="false",isThirdParty="false",name="Genesys Cloud IVR Basic Per Minute Charge",partNumber="PC-170-NV-PCIVRPERMIN",unitOfMeasureType="minute"} 0.00616
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="Canada Short Code Vanity 3 Month Recurring Charge",partNumber="PCSMS-170-NV-CSCV3M",unitOfMeasureType="number"} 3000
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="Canada Short Code Vanity Set Up One Time Charge",partNumber="PCSMS-170-NV-CSCOTC",unitOfMeasureType="number"} 3000
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="France Short Code SMS - 3 Month Recurring Charge",partNumber="GCSMS-170-NV-FRSCR3M",unitOfMeasureType="number"} 8400
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="France Short Code SMS Set Up - One Time Charge",partNumber="GCSMS-170-NV-FRSCOTC",unitOfMeasureType="number"} 3800
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate A",partNumber="PCSMS-170-NV-MRCA",unitOfMeasureType="number"} 0.9
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate B",partNumber="PCSMS-170-NV-MRCB",unitOfMeasureType="number"} 1.8
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate C",partNumber="PCSMS-170-NV-MRCC",unitOfMeasureType="number"} 0.9
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate D",partNumber="PCSMS-170-NV-MRCD",unitOfMeasureType="number"} 2.7
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate E",partNumber="PCSMS-170-NV-MRCE",unitOfMeasureType="number"} 4.5
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate F",partNumber="PCSMS-170-NV-MRCF",unitOfMeasureType="number"} 5.4
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate G",partNumber="PCSMS-170-NV-MRCG",unitOfMeasureType="number"} 9
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate H",partNumber="PCSMS-170-NV-MRCH",unitOfMeasureType="number"} 12.96
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate I",partNumber="PCSMS-170-NV-MRCI",unitOfMeasureType="number"} 25.2
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate J",partNumber="PCSMS-170-NV-MRCJ",unitOfMeasureType="number"} 67.5
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="US Short Code MMS One Time Setup",partNumber="PCMMS-170-NV-USSCOTC",unitOfMeasureType="number"} 500
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="United Kingdom Short Code Random 3 Month Recurring Charge",partNumber="PCSMS-170-NV-UKSCR3M",unitOfMeasureType="number"} 5000
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="United States Short Code Random 3 Month Recurring Charge",partNumber="PCSMS-170-NV-USSCR3M",unitOfMeasureType="number"} 3000
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="United States Short Code Set Up One Time Charge",partNumber="PCSMS-170-NV-USSCOTC",unitOfMeasureType="number"} 652
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="United States Short Code Vanity 3 Month Recurring Charge",partNumber="PCSMS-170-NV-USSCV3M",unitOfMeasureType="number"} 4500
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Authentication Conversation Pass-Through",partNumber="GC-170-NV-WAMESACPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Business Initiated Conversation Pass-Through",partNumber="GC-170-NV-WAMESSBICPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Marketing Conversation Pass-Through",partNumber="GC-170-NV-WAMESMCPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Service Conversation Pass-Through",partNumber="GC-170-NV-WAMESSCPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Template Message Usage",partNumber="GC-170-NV-WAMESSTMU",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp User Initiated Conversation Pass-Through",partNumber="GC-170-NV-WAMESSUICPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Utility Conversation Pass-Through",partNumber="GC-170-NV-WAMESUCPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA MMS Inbound Per Message",partNumber="PCMMS-170-NV-CAIB",unitOfMeasureType="message"} 0.01656
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA MMS Outbound Per Message",partNumber="PCMMS-170-NV-CAOB",unitOfMeasureType="message"} 0.0288
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Short Code Inbound Per Message",partNumber="PCSMS-170-NV-CASCSMSIB",unitOfMeasureType="message"} 0.008
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Short Code MMS Inbound Per Message",partNumber="PCMMS-170-NV-CASCIB",unitOfMeasureType="message"} 0.01
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Short Code MMS Outbound Per Message",partNumber="PCMMS-170-NV-CASCOB",unitOfMeasureType="message"} 0.02
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Short Code Outbound Per Message",partNumber="PCSMS-170-NV-CASCSMSOB",unitOfMeasureType="message"} 0.03
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Toll-Free MMS Inbound Per Message",partNumber="GC-MMS-170-NV-CATFIN",unitOfMeasureType="message"} 0.0216
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Toll-Free MMS Outbound Per Message",partNumber="GC-MMS-170-NV-CATFOB",unitOfMeasureType="message"} 0.0288
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="France Short Code SMS Inbound Per Message",partNumber="GCSMS-170-NV-FRSCSMSIB",unitOfMeasureType="message"} 0.008
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="France Short Code SMS Outbound Per Message",partNumber="GCSMS-170-NV-FRSCSMSOB",unitOfMeasureType="message"} 0.056
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="Genesys Cloud Inbound Messaging",partNumber="PC-170-NV-INMESS",unitOfMeasureType="conversation"} 0.11
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Inbound Rate A",partNumber="PCSMS-170-NV-INA",unitOfMeasureType="message"} 0.0072
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Inbound Rate B",partNumber="PCSMS-170-NV-INB",unitOfMeasureType="message"} 0.0072
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Inbound Rate C",partNumber="PCSMS-170-NV-INC",unitOfMeasureType="message"} 0.0216
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Inbound Rate D",partNumber="PCSMS-170-NV-IND",unitOfMeasureType="message"} 0.036
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Inbound Rate E",partNumber="PCSMS-170-NV-INE",unitOfMeasureType="message"} 0.045
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate A",partNumber="PCSMS-170-NV-OUTA",unitOfMeasureType="message"} 0.0072
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate B",partNumber="PCSMS-170-NV-OUTB",unitOfMeasureType="message"} 0.009
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate C",partNumber="PCSMS-170-NV-OUTC",unitOfMeasureType="message"} 0.0216
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate D",partNumber="PCSMS-170-NV-OUTD",unitOfMeasureType="message"} 0.0288
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate E",partNumber="PCSMS-170-NV-OUTE",unitOfMeasureType="message"} 0.036
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate F",partNumber="PCSMS-170-NV-OUTF",unitOfMeasureType="message"} 0.0432
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate G",partNumber="PCSMS-170-NV-OUTG",unitOfMeasureType="message"} 0.0504
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate H",partNumber="PCSMS-170-NV-OUTH",unitOfMeasureType="message"} 0.0576
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate I",partNumber="PCSMS-170-NV-OUTI",unitOfMeasureType="message"} 0.0648
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate J",partNumber="PCSMS-170-NV-OUTJ",unitOfMeasureType="message"} 0.072
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate K",partNumber="PCSMS-170-NV-OUTK",unitOfMeasureType="message"} 0.0792
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate L",partNumber="PCSMS-170-NV-OUTL",unitOfMeasureType="message"} 0.0864
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate M",partNumber="PCSMS-170-NV-OUTM",unitOfMeasureType="message"} 0.0936
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate N",partNumber="PCSMS-170-NV-OUTN",unitOfMeasureType="message"} 0.108
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate O",partNumber="PCSMS-170-NV-OUTO",unitOfMeasureType="message"} 0.144
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate P",partNumber="PCSMS-170-NV-OUTP",unitOfMeasureType="message"} 0.216
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate Q",partNumber="PCSMS-170-NV-OUTQ",unitOfMeasureType="message"} 0.288
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US MMS Inbound Per Message",partNumber="PCMMS-170-NV-USIB",unitOfMeasureType="message"} 0.01296
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US MMS Outbound Per Message",partNumber="PCMMS-170-NV-USOB",unitOfMeasureType="message"} 0.0252
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Short Code Inbound Per Message",partNumber="PCSMS-170-NV-USSCSMSIB",unitOfMeasureType="message"} 0.009
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Short Code MMS Inbound Per Message",partNumber="PCMMS-170-NV-USSCIB",unitOfMeasureType="message"} 0.02
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Short Code MMS Outbound Per Message",partNumber="PCMMS-170-NV-USSCOB",unitOfMeasureType="message"} 0.02
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Short Code Outbound Per Message",partNumber="PCSMS-170-NV-USSCSMSOB",unitOfMeasureType="message"} 0.01
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Toll-Free MMS Inbound Per Message",partNumber="GC-MMS-170-NV-USTFIN",unitOfMeasureType="message"} 0.0216
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Toll-Free MMS Outbound Per Message",partNumber="GC-MMS-170-NV-USTFOB",unitOfMeasureType="message"} 0.0288
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="United Kingdom Short Code SMS Inbound Per Message",partNumber="PCSMS-170-NV-UKSCSMSIB",unitOfMeasureType="message"} 0.008
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="United Kingdom Short Code SMS Outbound Per Message",partNumber="PCSMS-170-NV-UKSCSMSOB",unitOfMeasureType="message"} 0.04
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="false",isThirdParty="false",name="Genesys Cloud BYOC Cloud",partNumber="PV-170-NV-PCBYOC",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="false",isThirdParty="false",name="Genesys Cloud Voice",partNumber="PV-170-NV-PCVOICE",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="false",isThirdParty="false",name="Genesys Cloud for Voice Transcription Fair Use (Legacy)",partNumber="GC-170-NV-VTFAIRUSEO",unitOfMeasureType="minute"} 0.0062
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate A",partNumber="PC-170-NV-PCBYOTA",unitOfMeasureType="unit"} 2.464
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate B Per Transaction",partNumber="GC-170-NV-BYOTBPT",unitOfMeasureType="unit"} 0.00037
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate C Per Minute",partNumber="GC-170-NV-BYOTC",unitOfMeasureType="minute"} 0.01232
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate D Per Transaction",partNumber="GC-170-NV-BYOTDPT",unitOfMeasureType="unit"} 0.000185
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate E Per Minute",partNumber="GC-170-NV-BYOTE",unitOfMeasureType="minute"} 0.0616
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Directory Assistance",partNumber="PVR-170-NV-CADA",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Extended Inbound Calling Service",partNumber="PVR-170-NV-CAXLCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Extended Outbound Calling Service",partNumber="PVR-170-NV-CAXOCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Extended Toll-free Inbound Calling Service",partNumber="PVR-170-NV-CAXTCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Inbound Calling Service",partNumber="PVR-170-NV-CALCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada International Outbound Calling Service",partNumber="PVR-170-NV-CAIOCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Local Number",partNumber="PVR-170-NV-CALN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada On-Net Calling",partNumber="PVR-170-NV-CAONNET",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Short Duration Call Surcharge",partNumber="PVR-170-NV-CASDC",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Toll-free Inbound Calling Service",partNumber="PVR-170-NV-CATFCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Toll-free Number",partNumber="PVR-170-NV-CATFN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Toll-free Vanity Number",partNumber="PVR-170-NV-CATFVN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Directory Assistance",partNumber="PVR-170-NV-UKDA",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="EMEA Inbound Calling Service",partNumber="PVR-170-NV-UKLCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="EMEA Short Duration Call Surcharge",partNumber="PVR-170-NV-EMEASDC",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Genesys Cloud Extended Voice Transcription",partNumber="GC-170-NV-EVTS",unitOfMeasureType="minute"} 0.0123
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Genesys Cloud Short Message Service (SMS)",partNumber="PCSMS-170-NV-SMS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Genesys Cloud for Instagram Messaging",partNumber="GC-170-NV-INSTAMESS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Genesys Cloud for Predictive Engagement Events",partNumber="PC-170-NV-PCPREDICTEVENT",unitOfMeasureType="event"} 0.000308
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Genesys Cloud for WhatsApp Messaging",partNumber="PC-170-NV-WAMESS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="International Outbound Calling Service",partNumber="PVR-170-NV-UKIOCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Local Number",partNumber="PVR-170-NV-UKLN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Outbound Calling Service",partNumber="PVR-170-NV-UKOCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Outbound Email Monthly Usage",partNumber="GC-170-NV-OUTEMAILMU",unitOfMeasureType="transaction"} 0.001008
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Toll-free Inbound Calling Service Default Rate",partNumber="PVR-170-NV-UKTFCSDEF",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Toll-free Inbound Calling Service LandLine",partNumber="PVR-170-NV-UKTFCSL",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Toll-free Inbound Calling Service Mobile",partNumber="PVR-170-NV-UKTFCSM",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Toll-free Number",partNumber="PVR-170-NV-UKTFN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Toll-free Vanity Number",partNumber="PVR-170-NV-UKTFVN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. 911 National Emergency Call Center",partNumber="PVR-170-NV-USNECC",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Directory Assistance",partNumber="PVR-170-NV-USDA",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Extended Inbound Calling Service",partNumber="PVR-170-NV-USXLCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Extended Local Number",partNumber="PVR-170-NV-USXLN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Extended Outbound Calling Service",partNumber="PVR-170-NV-USXOCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Extended Toll-free Inbound Calling Service",partNumber="PVR-170-NV-USXTCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Inbound Caller ID Name Delivery",partNumber="PVR-170-NV-US-ICNAM",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Inbound Calling Service",partNumber="PVR-170-NV-USLCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. International Outbound Calling Service",partNumber="PVR-170-NV-USIOCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Local Number",partNumber="PVR-170-NV-USLN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. National Toll-free Directory Listing",partNumber="PVR-170-NV-USNTFL",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Outbound Calling Service",partNumber="PVR-170-NV-USOCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Short Duration Call Surcharge",partNumber="PVR-170-NV-USSDC",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Toll-free Inbound Calling Service",partNumber="PVR-170-NV-USTFCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Toll-free Number",partNumber="PVR-170-NV-USTFN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Toll-free Vanity Number",partNumber="PVR-170-NV-USTFVN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="rollup",isCancellable="false",isThirdParty="false",name="AI Experience Tokens Concurrent",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0.616
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="storage",isCancellable="false",isThirdParty="false",name="Genesys Cloud Data Storage",partNumber="PC-170-NV-PCDSOVER",unitOfMeasureType="gb"} 0.154
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="storage-category",isCancellable="false",isThirdParty="false",name="Call",partNumber="NA",unitOfMeasureType="gb"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="storage-category",isCancellable="false",isThirdParty="false",name="Flow",partNumber="NA",unitOfMeasureType="gb"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="storage-category",isCancellable="false",isThirdParty="false",name="Screen",partNumber="NA",unitOfMeasureType="gb"} 0
+genesys_cloud_trusteebilling_overage_price{bundleQuantity="1",grouping="user-license",isCancellable="false",isThirdParty="false",name="Genesys Cloud Min Requirement",partNumber="PC-170-NV-MNRQ",unitOfMeasureType="seat"} 1
+# HELP genesys_cloud_trusteebilling_overview overview of trustee billing settings
+# TYPE genesys_cloud_trusteebilling_overview counter
+genesys_cloud_trusteebilling_overview{billingPeriodEndDate="2026-06-24 23:59:59",billingPeriodStartDate="2026-05-25 00:00:00",currency="EUR",rampPeriodEndDate="2025-01-24 23:59:59",rampPeriodStartDate="2024-01-25 00:00:00",subscriptionType="PREPAY"} 1
+# HELP genesys_cloud_trusteebilling_prepay_price prepay price of api resource
+# TYPE genesys_cloud_trusteebilling_prepay_price counter
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="api",isCancellable="false",isThirdParty="false",name="Genesys Cloud API Resource Usage",partNumber="PC-170-NV-PCAPIOVER",unitOfMeasureType="request"} 0
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="billable-app-concurrent-license",isCancellable="false",isThirdParty="false",name="Genesys Cloud CX 3 Concurrent",partNumber="PC-170-NV-USR3C",unitOfMeasureType="user"} 82.8
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="billable-app-usage-license",isCancellable="false",isThirdParty="false",name="Genesys Cloud Collaborate User",partNumber="PC-170-NV-USCOL",unitOfMeasureType="user"} 0
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="billable-app-usage-license",isCancellable="false",isThirdParty="false",name="Genesys Cloud Communicate User",partNumber="PC-170-NV-USCOM",unitOfMeasureType="user"} 6.16
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="billable-app-usage-license",isCancellable="true",isThirdParty="false",name="Genesys Cloud for Wallboard Device Charge",partNumber="PC-170-NV-PCWALLDC",unitOfMeasureType="user"} 9.24
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="device",isCancellable="true",isThirdParty="false",name="Genesys Cloud Static WebRTC TURN Charge",partNumber="PC-170-NV-PCSTATURN",unitOfMeasureType="device"} 0
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="ivr",isCancellable="false",isThirdParty="false",name="Genesys Cloud IVR Basic Per Minute Charge",partNumber="PC-170-NV-PCIVRPERMIN",unitOfMeasureType="minute"} 0
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="France Short Code SMS - 3 Month Recurring Charge",partNumber="GCSMS-170-NV-FRSCR3M",unitOfMeasureType="number"} 8400
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="France Short Code SMS Set Up - One Time Charge",partNumber="GCSMS-170-NV-FRSCOTC",unitOfMeasureType="number"} 3800
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="US Short Code MMS One Time Setup",partNumber="PCMMS-170-NV-USSCOTC",unitOfMeasureType="number"} 500
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Authentication Conversation Pass-Through",partNumber="GC-170-NV-WAMESACPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Business Initiated Conversation Pass-Through",partNumber="GC-170-NV-WAMESSBICPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Marketing Conversation Pass-Through",partNumber="GC-170-NV-WAMESMCPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Service Conversation Pass-Through",partNumber="GC-170-NV-WAMESSCPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Template Message Usage",partNumber="GC-170-NV-WAMESSTMU",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp User Initiated Conversation Pass-Through",partNumber="GC-170-NV-WAMESSUICPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Utility Conversation Pass-Through",partNumber="GC-170-NV-WAMESUCPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA MMS Inbound Per Message",partNumber="PCMMS-170-NV-CAIB",unitOfMeasureType="message"} 0.01656
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA MMS Outbound Per Message",partNumber="PCMMS-170-NV-CAOB",unitOfMeasureType="message"} 0.0288
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Short Code MMS Inbound Per Message",partNumber="PCMMS-170-NV-CASCIB",unitOfMeasureType="message"} 0.01
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Short Code MMS Outbound Per Message",partNumber="PCMMS-170-NV-CASCOB",unitOfMeasureType="message"} 0.02
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Toll-Free MMS Inbound Per Message",partNumber="GC-MMS-170-NV-CATFIN",unitOfMeasureType="message"} 0.0216
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Toll-Free MMS Outbound Per Message",partNumber="GC-MMS-170-NV-CATFOB",unitOfMeasureType="message"} 0.0288
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="France Short Code SMS Inbound Per Message",partNumber="GCSMS-170-NV-FRSCSMSIB",unitOfMeasureType="message"} 0.008
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="France Short Code SMS Outbound Per Message",partNumber="GCSMS-170-NV-FRSCSMSOB",unitOfMeasureType="message"} 0.056
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="Genesys Cloud Inbound Messaging",partNumber="PC-170-NV-INMESS",unitOfMeasureType="conversation"} 0.11
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate P",partNumber="PCSMS-170-NV-OUTP",unitOfMeasureType="message"} 0.216
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate Q",partNumber="PCSMS-170-NV-OUTQ",unitOfMeasureType="message"} 0.288
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US MMS Inbound Per Message",partNumber="PCMMS-170-NV-USIB",unitOfMeasureType="message"} 0.01296
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US MMS Outbound Per Message",partNumber="PCMMS-170-NV-USOB",unitOfMeasureType="message"} 0.0252
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Short Code MMS Inbound Per Message",partNumber="PCMMS-170-NV-USSCIB",unitOfMeasureType="message"} 0.02
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Short Code MMS Outbound Per Message",partNumber="PCMMS-170-NV-USSCOB",unitOfMeasureType="message"} 0.02
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Toll-Free MMS Inbound Per Message",partNumber="GC-MMS-170-NV-USTFIN",unitOfMeasureType="message"} 0.0216
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Toll-Free MMS Outbound Per Message",partNumber="GC-MMS-170-NV-USTFOB",unitOfMeasureType="message"} 0.0288
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="resource",isCancellable="false",isThirdParty="false",name="Genesys Cloud for Voice Transcription Fair Use (Legacy)",partNumber="GC-170-NV-VTFAIRUSEO",unitOfMeasureType="minute"} 0
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate A",partNumber="PC-170-NV-PCBYOTA",unitOfMeasureType="unit"} 2.464
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate B Per Transaction",partNumber="GC-170-NV-BYOTBPT",unitOfMeasureType="unit"} 0.00037
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate C Per Minute",partNumber="GC-170-NV-BYOTC",unitOfMeasureType="minute"} 0.01232
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate D Per Transaction",partNumber="GC-170-NV-BYOTDPT",unitOfMeasureType="unit"} 0.000185
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate E Per Minute",partNumber="GC-170-NV-BYOTE",unitOfMeasureType="minute"} 0.0616
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Genesys Cloud Extended Voice Transcription",partNumber="GC-170-NV-EVTS",unitOfMeasureType="minute"} 0.0123
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Genesys Cloud for Predictive Engagement Events",partNumber="PC-170-NV-PCPREDICTEVENT",unitOfMeasureType="event"} 0.000308
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Outbound Email Monthly Usage",partNumber="GC-170-NV-OUTEMAILMU",unitOfMeasureType="transaction"} 0.001008
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="rollup",isCancellable="false",isThirdParty="false",name="AI Experience Tokens Concurrent",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0.616
+genesys_cloud_trusteebilling_prepay_price{bundleQuantity="1",grouping="storage",isCancellable="false",isThirdParty="false",name="Genesys Cloud Data Storage",partNumber="PC-170-NV-PCDSOVER",unitOfMeasureType="gb"} 0
+# HELP genesys_cloud_trusteebilling_prepay_quantity prepay quantity of api resource
+# TYPE genesys_cloud_trusteebilling_prepay_quantity counter
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="api",isCancellable="false",isThirdParty="false",name="Genesys Cloud API Resource Usage",partNumber="PC-170-NV-PCAPIOVER",unitOfMeasureType="request"} 1.62526e+08
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="billable-app-concurrent-license",isCancellable="false",isThirdParty="false",name="Genesys Cloud CX 3 Concurrent",partNumber="PC-170-NV-USR3C",unitOfMeasureType="user"} 893
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="billable-app-usage-license",isCancellable="false",isThirdParty="false",name="Genesys Cloud Collaborate User",partNumber="PC-170-NV-USCOL",unitOfMeasureType="user"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="billable-app-usage-license",isCancellable="false",isThirdParty="false",name="Genesys Cloud Communicate User",partNumber="PC-170-NV-USCOM",unitOfMeasureType="user"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="billable-app-usage-license",isCancellable="true",isThirdParty="false",name="Genesys Cloud for Wallboard Device Charge",partNumber="PC-170-NV-PCWALLDC",unitOfMeasureType="user"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="device",isCancellable="true",isThirdParty="false",name="Genesys Cloud Static WebRTC TURN Charge",partNumber="PC-170-NV-PCSTATURN",unitOfMeasureType="device"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="ivr",isCancellable="false",isThirdParty="false",name="Genesys Cloud IVR Basic Per Minute Charge",partNumber="PC-170-NV-PCIVRPERMIN",unitOfMeasureType="minute"} 3.772925e+06
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="France Short Code SMS - 3 Month Recurring Charge",partNumber="GCSMS-170-NV-FRSCR3M",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="France Short Code SMS Set Up - One Time Charge",partNumber="GCSMS-170-NV-FRSCOTC",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="US Short Code MMS One Time Setup",partNumber="PCMMS-170-NV-USSCOTC",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Authentication Conversation Pass-Through",partNumber="GC-170-NV-WAMESACPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Business Initiated Conversation Pass-Through",partNumber="GC-170-NV-WAMESSBICPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Marketing Conversation Pass-Through",partNumber="GC-170-NV-WAMESMCPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Service Conversation Pass-Through",partNumber="GC-170-NV-WAMESSCPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Template Message Usage",partNumber="GC-170-NV-WAMESSTMU",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp User Initiated Conversation Pass-Through",partNumber="GC-170-NV-WAMESSUICPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Utility Conversation Pass-Through",partNumber="GC-170-NV-WAMESUCPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA MMS Inbound Per Message",partNumber="PCMMS-170-NV-CAIB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA MMS Outbound Per Message",partNumber="PCMMS-170-NV-CAOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Short Code MMS Inbound Per Message",partNumber="PCMMS-170-NV-CASCIB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Short Code MMS Outbound Per Message",partNumber="PCMMS-170-NV-CASCOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Toll-Free MMS Inbound Per Message",partNumber="GC-MMS-170-NV-CATFIN",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Toll-Free MMS Outbound Per Message",partNumber="GC-MMS-170-NV-CATFOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="France Short Code SMS Inbound Per Message",partNumber="GCSMS-170-NV-FRSCSMSIB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="France Short Code SMS Outbound Per Message",partNumber="GCSMS-170-NV-FRSCSMSOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="Genesys Cloud Inbound Messaging",partNumber="PC-170-NV-INMESS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate P",partNumber="PCSMS-170-NV-OUTP",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate Q",partNumber="PCSMS-170-NV-OUTQ",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US MMS Inbound Per Message",partNumber="PCMMS-170-NV-USIB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US MMS Outbound Per Message",partNumber="PCMMS-170-NV-USOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Short Code MMS Inbound Per Message",partNumber="PCMMS-170-NV-USSCIB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Short Code MMS Outbound Per Message",partNumber="PCMMS-170-NV-USSCOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Toll-Free MMS Inbound Per Message",partNumber="GC-MMS-170-NV-USTFIN",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Toll-Free MMS Outbound Per Message",partNumber="GC-MMS-170-NV-USTFOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="resource",isCancellable="false",isThirdParty="false",name="Genesys Cloud for Voice Transcription Fair Use (Legacy)",partNumber="GC-170-NV-VTFAIRUSEO",unitOfMeasureType="minute"} 5.8175e+06
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate A",partNumber="PC-170-NV-PCBYOTA",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate B Per Transaction",partNumber="GC-170-NV-BYOTBPT",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate C Per Minute",partNumber="GC-170-NV-BYOTC",unitOfMeasureType="minute"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate D Per Transaction",partNumber="GC-170-NV-BYOTDPT",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate E Per Minute",partNumber="GC-170-NV-BYOTE",unitOfMeasureType="minute"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Genesys Cloud Extended Voice Transcription",partNumber="GC-170-NV-EVTS",unitOfMeasureType="minute"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Outbound Email Monthly Usage",partNumber="GC-170-NV-OUTEMAILMU",unitOfMeasureType="transaction"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="rollup",isCancellable="false",isThirdParty="false",name="AI Experience Tokens Concurrent",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_prepay_quantity{bundleQuantity="1",grouping="storage",isCancellable="false",isThirdParty="false",name="Genesys Cloud Data Storage",partNumber="PC-170-NV-PCDSOVER",unitOfMeasureType="gb"} 37729.25
+# HELP genesys_cloud_trusteebilling_usage_quantity usage quantity of api resource
+# TYPE genesys_cloud_trusteebilling_usage_quantity counter
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="api",isCancellable="false",isThirdParty="false",name="Genesys Cloud API Resource Usage",partNumber="PC-170-NV-PCAPIOVER",unitOfMeasureType="request"} 1.701982e+06
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="billable-app-concurrent-license",isCancellable="false",isThirdParty="false",name="Genesys Cloud CX 3 Concurrent",partNumber="PC-170-NV-USR3C",unitOfMeasureType="user"} 841
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="billable-app-usage-license",isCancellable="false",isThirdParty="false",name="Genesys Cloud Collaborate User",partNumber="PC-170-NV-USCOL",unitOfMeasureType="user"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="billable-app-usage-license",isCancellable="false",isThirdParty="false",name="Genesys Cloud Communicate User",partNumber="PC-170-NV-USCOM",unitOfMeasureType="user"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="billable-app-usage-license",isCancellable="true",isThirdParty="false",name="Genesys Cloud for Wallboard Device Charge",partNumber="PC-170-NV-PCWALLDC",unitOfMeasureType="user"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="device",isCancellable="false",isThirdParty="false",name="Genesys Cloud Communicate Stand-alone Phone",partNumber="PC-170-NV-USCOMSAP",unitOfMeasureType="phone"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="device",isCancellable="true",isThirdParty="false",name="Genesys Cloud Static WebRTC TURN Charge",partNumber="PC-170-NV-PCSTATURN",unitOfMeasureType="device"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="fair-use",isCancellable="false",isThirdParty="false",name="AI Experience Tokens Concurrent",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 350
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="fair-use",isCancellable="false",isThirdParty="false",name="Genesys Cloud Extended Voice Transcription",partNumber="GC-170-NV-EVTS",unitOfMeasureType="minute"} 3900
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="ivr",isCancellable="false",isThirdParty="false",name="Genesys Cloud IVR Basic Per Minute Charge",partNumber="PC-170-NV-PCIVRPERMIN",unitOfMeasureType="minute"} 822
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="Canada Short Code Vanity 3 Month Recurring Charge",partNumber="PCSMS-170-NV-CSCV3M",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="Canada Short Code Vanity Set Up One Time Charge",partNumber="PCSMS-170-NV-CSCOTC",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="France Short Code SMS - 3 Month Recurring Charge",partNumber="GCSMS-170-NV-FRSCR3M",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="France Short Code SMS Set Up - One Time Charge",partNumber="GCSMS-170-NV-FRSCOTC",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate A",partNumber="PCSMS-170-NV-MRCA",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate B",partNumber="PCSMS-170-NV-MRCB",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate C",partNumber="PCSMS-170-NV-MRCC",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate D",partNumber="PCSMS-170-NV-MRCD",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate E",partNumber="PCSMS-170-NV-MRCE",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate F",partNumber="PCSMS-170-NV-MRCF",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate G",partNumber="PCSMS-170-NV-MRCG",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate H",partNumber="PCSMS-170-NV-MRCH",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate I",partNumber="PCSMS-170-NV-MRCI",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="SMS MRC Rate J",partNumber="PCSMS-170-NV-MRCJ",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="US Short Code MMS One Time Setup",partNumber="PCMMS-170-NV-USSCOTC",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="United Kingdom Short Code Random 3 Month Recurring Charge",partNumber="PCSMS-170-NV-UKSCR3M",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="United States Short Code Random 3 Month Recurring Charge",partNumber="PCSMS-170-NV-USSCR3M",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="United States Short Code Set Up One Time Charge",partNumber="PCSMS-170-NV-USSCOTC",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="United States Short Code Vanity 3 Month Recurring Charge",partNumber="PCSMS-170-NV-USSCV3M",unitOfMeasureType="number"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Authentication Conversation Pass-Through",partNumber="GC-170-NV-WAMESACPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Business Initiated Conversation Pass-Through",partNumber="GC-170-NV-WAMESSBICPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Marketing Conversation Pass-Through",partNumber="GC-170-NV-WAMESMCPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Service Conversation Pass-Through",partNumber="GC-170-NV-WAMESSCPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Template Message Usage",partNumber="GC-170-NV-WAMESSTMU",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp User Initiated Conversation Pass-Through",partNumber="GC-170-NV-WAMESSUICPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging",isCancellable="true",isThirdParty="false",name="WhatsApp Utility Conversation Pass-Through",partNumber="GC-170-NV-WAMESUCPASS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA MMS Inbound Per Message",partNumber="PCMMS-170-NV-CAIB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA MMS Outbound Per Message",partNumber="PCMMS-170-NV-CAOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Short Code Inbound Per Message",partNumber="PCSMS-170-NV-CASCSMSIB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Short Code MMS Inbound Per Message",partNumber="PCMMS-170-NV-CASCIB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Short Code MMS Outbound Per Message",partNumber="PCMMS-170-NV-CASCOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Short Code Outbound Per Message",partNumber="PCSMS-170-NV-CASCSMSOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Toll-Free MMS Inbound Per Message",partNumber="GC-MMS-170-NV-CATFIN",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="CA Toll-Free MMS Outbound Per Message",partNumber="GC-MMS-170-NV-CATFOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="France Short Code SMS Inbound Per Message",partNumber="GCSMS-170-NV-FRSCSMSIB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="France Short Code SMS Outbound Per Message",partNumber="GCSMS-170-NV-FRSCSMSOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="Genesys Cloud Inbound Messaging",partNumber="PC-170-NV-INMESS",unitOfMeasureType="conversation"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Inbound Rate A",partNumber="PCSMS-170-NV-INA",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Inbound Rate B",partNumber="PCSMS-170-NV-INB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Inbound Rate C",partNumber="PCSMS-170-NV-INC",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Inbound Rate D",partNumber="PCSMS-170-NV-IND",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Inbound Rate E",partNumber="PCSMS-170-NV-INE",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate A",partNumber="PCSMS-170-NV-OUTA",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate B",partNumber="PCSMS-170-NV-OUTB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate C",partNumber="PCSMS-170-NV-OUTC",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate D",partNumber="PCSMS-170-NV-OUTD",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate E",partNumber="PCSMS-170-NV-OUTE",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate F",partNumber="PCSMS-170-NV-OUTF",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate G",partNumber="PCSMS-170-NV-OUTG",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate H",partNumber="PCSMS-170-NV-OUTH",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate I",partNumber="PCSMS-170-NV-OUTI",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate J",partNumber="PCSMS-170-NV-OUTJ",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate K",partNumber="PCSMS-170-NV-OUTK",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate L",partNumber="PCSMS-170-NV-OUTL",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate M",partNumber="PCSMS-170-NV-OUTM",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate N",partNumber="PCSMS-170-NV-OUTN",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate O",partNumber="PCSMS-170-NV-OUTO",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate P",partNumber="PCSMS-170-NV-OUTP",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="SMS Outbound Rate Q",partNumber="PCSMS-170-NV-OUTQ",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US MMS Inbound Per Message",partNumber="PCMMS-170-NV-USIB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US MMS Outbound Per Message",partNumber="PCMMS-170-NV-USOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Short Code Inbound Per Message",partNumber="PCSMS-170-NV-USSCSMSIB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Short Code MMS Inbound Per Message",partNumber="PCMMS-170-NV-USSCIB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Short Code MMS Outbound Per Message",partNumber="PCMMS-170-NV-USSCOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Short Code Outbound Per Message",partNumber="PCSMS-170-NV-USSCSMSOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Toll-Free MMS Inbound Per Message",partNumber="GC-MMS-170-NV-USTFIN",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="US Toll-Free MMS Outbound Per Message",partNumber="GC-MMS-170-NV-USTFOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="United Kingdom Short Code SMS Inbound Per Message",partNumber="PCSMS-170-NV-UKSCSMSIB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="messaging-usage",isCancellable="true",isThirdParty="false",name="United Kingdom Short Code SMS Outbound Per Message",partNumber="PCSMS-170-NV-UKSCSMSOB",unitOfMeasureType="message"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="false",isThirdParty="false",name="Genesys Cloud BYOC Cloud",partNumber="PV-170-NV-PCBYOC",unitOfMeasureType="unit"} 1
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="false",isThirdParty="false",name="Genesys Cloud Voice",partNumber="PV-170-NV-PCVOICE",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="false",isThirdParty="false",name="Genesys Cloud for Voice Transcription Fair Use (Legacy)",partNumber="GC-170-NV-VTFAIRUSEO",unitOfMeasureType="minute"} 33045
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate A",partNumber="PC-170-NV-PCBYOTA",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate B Per Transaction",partNumber="GC-170-NV-BYOTBPT",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate C Per Minute",partNumber="GC-170-NV-BYOTC",unitOfMeasureType="minute"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate D Per Transaction",partNumber="GC-170-NV-BYOTDPT",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="BYOT Rate E Per Minute",partNumber="GC-170-NV-BYOTE",unitOfMeasureType="minute"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Directory Assistance",partNumber="PVR-170-NV-CADA",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Extended Inbound Calling Service",partNumber="PVR-170-NV-CAXLCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Extended Outbound Calling Service",partNumber="PVR-170-NV-CAXOCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Extended Toll-free Inbound Calling Service",partNumber="PVR-170-NV-CAXTCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Inbound Calling Service",partNumber="PVR-170-NV-CALCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada International Outbound Calling Service",partNumber="PVR-170-NV-CAIOCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Local Number",partNumber="PVR-170-NV-CALN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada On-Net Calling",partNumber="PVR-170-NV-CAONNET",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Short Duration Call Surcharge",partNumber="PVR-170-NV-CASDC",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Toll-free Inbound Calling Service",partNumber="PVR-170-NV-CATFCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Toll-free Number",partNumber="PVR-170-NV-CATFN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Canada Toll-free Vanity Number",partNumber="PVR-170-NV-CATFVN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Directory Assistance",partNumber="PVR-170-NV-UKDA",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="EMEA Inbound Calling Service",partNumber="PVR-170-NV-UKLCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="EMEA Short Duration Call Surcharge",partNumber="PVR-170-NV-EMEASDC",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Genesys Cloud Extended Voice Transcription",partNumber="GC-170-NV-EVTS",unitOfMeasureType="minute"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Genesys Cloud Short Message Service (SMS)",partNumber="PCSMS-170-NV-SMS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Genesys Cloud for Instagram Messaging",partNumber="GC-170-NV-INSTAMESS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Genesys Cloud for Predictive Engagement Events",partNumber="PC-170-NV-PCPREDICTEVENT",unitOfMeasureType="event"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Genesys Cloud for WhatsApp Messaging",partNumber="PC-170-NV-WAMESS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="International Outbound Calling Service",partNumber="PVR-170-NV-UKIOCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Local Number",partNumber="PVR-170-NV-UKLN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Outbound Calling Service",partNumber="PVR-170-NV-UKOCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Outbound Email Monthly Usage",partNumber="GC-170-NV-OUTEMAILMU",unitOfMeasureType="transaction"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Toll-free Inbound Calling Service Default Rate",partNumber="PVR-170-NV-UKTFCSDEF",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Toll-free Inbound Calling Service LandLine",partNumber="PVR-170-NV-UKTFCSL",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Toll-free Inbound Calling Service Mobile",partNumber="PVR-170-NV-UKTFCSM",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Toll-free Number",partNumber="PVR-170-NV-UKTFN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="Toll-free Vanity Number",partNumber="PVR-170-NV-UKTFVN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. 911 National Emergency Call Center",partNumber="PVR-170-NV-USNECC",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Directory Assistance",partNumber="PVR-170-NV-USDA",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Extended Inbound Calling Service",partNumber="PVR-170-NV-USXLCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Extended Local Number",partNumber="PVR-170-NV-USXLN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Extended Outbound Calling Service",partNumber="PVR-170-NV-USXOCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Extended Toll-free Inbound Calling Service",partNumber="PVR-170-NV-USXTCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Inbound Caller ID Name Delivery",partNumber="PVR-170-NV-US-ICNAM",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Inbound Calling Service",partNumber="PVR-170-NV-USLCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. International Outbound Calling Service",partNumber="PVR-170-NV-USIOCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Local Number",partNumber="PVR-170-NV-USLN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. National Toll-free Directory Listing",partNumber="PVR-170-NV-USNTFL",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Outbound Calling Service",partNumber="PVR-170-NV-USOCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Short Duration Call Surcharge",partNumber="PVR-170-NV-USSDC",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Toll-free Inbound Calling Service",partNumber="PVR-170-NV-USTFCS",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Toll-free Number",partNumber="PVR-170-NV-USTFN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="resource",isCancellable="true",isThirdParty="false",name="U.S. Toll-free Vanity Number",partNumber="PVR-170-NV-USTFVN",unitOfMeasureType="unit"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="rollup",isCancellable="false",isThirdParty="false",name="AI Experience Tokens Concurrent",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 131
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="Genesys Agent Copilot",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 120
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="Genesys Cloud Agentic Virtual Agent",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="storage",isCancellable="false",isThirdParty="false",name="Genesys Cloud Data Storage",partNumber="PC-170-NV-PCDSOVER",unitOfMeasureType="gb"} 240
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="storage-category",isCancellable="false",isThirdParty="false",name="Call",partNumber="NA",unitOfMeasureType="gb"} 239.66094758
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="storage-category",isCancellable="false",isThirdParty="false",name="Flow",partNumber="NA",unitOfMeasureType="gb"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="storage-category",isCancellable="false",isThirdParty="false",name="Screen",partNumber="NA",unitOfMeasureType="gb"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="1",grouping="user-license",isCancellable="false",isThirdParty="false",name="Genesys Cloud Min Requirement",partNumber="PC-170-NV-MNRQ",unitOfMeasureType="seat"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="17",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="Genesys Cloud Predictive Routing",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="17",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="Genesys Cloud for Bot Flow - Voice",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="2",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="AI Translate",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="2",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="Genesys Cloud Virtual Agent",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="20",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="AI Scoring",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="20",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="Genesys Cloud Copilot Action",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="400",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="Apple Private Messaging",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="400",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="Facebook Private Messaging",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="400",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="Facebook Public Post Ingestion",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="400",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="Facebook Public Post Response",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="400",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="Instagram Private Messaging",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="400",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="Instagram Public Post Ingestion",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="400",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="Instagram Public Post Response",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="400",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="WhatsApp Private Messaging",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="400",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="WhatsApp Public Post Ingestion",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="400",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="WhatsApp Public Post Response",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="400",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="X Private Messaging",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="400",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="X Public Post Ingestion",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="400",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="X Public Post Response",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="50",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="AI Summary",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 0
+genesys_cloud_trusteebilling_usage_quantity{bundleQuantity="51",grouping="rollup-usage",isCancellable="false",isThirdParty="false",name="Genesys Cloud for Bot Flow - Digital",partNumber="GC-170-NV-AITC",unitOfMeasureType="token"} 11
+# HELP go_build_info Build information about the main Go module.
+# TYPE go_build_info gauge
+go_build_info{checksum="",path="github.com/sabio-engineering-product/monitoring-genesys-cloud-exporter",version="(devel)"} 1
+# HELP go_gc_duration_seconds A summary of the pause duration of garbage collection cycles.
+# TYPE go_gc_duration_seconds summary
+go_gc_duration_seconds{quantile="0"} 5.1772e-05
+go_gc_duration_seconds{quantile="0.25"} 5.7831e-05
+go_gc_duration_seconds{quantile="0.5"} 0.000141203
+go_gc_duration_seconds{quantile="0.75"} 0.000265794
+go_gc_duration_seconds{quantile="1"} 0.000728572
+go_gc_duration_seconds_sum 0.004572364
+go_gc_duration_seconds_count 26
+# HELP go_goroutines Number of goroutines that currently exist.
+# TYPE go_goroutines gauge
+go_goroutines 8
+# HELP go_info Information about the Go environment.
+# TYPE go_info gauge
+go_info{version="go1.21.13"} 1
+# HELP go_memstats_alloc_bytes Number of bytes allocated and still in use.
+# TYPE go_memstats_alloc_bytes gauge
+go_memstats_alloc_bytes 3.517256e+06
+# HELP go_memstats_alloc_bytes_total Total number of bytes allocated, even if freed.
+# TYPE go_memstats_alloc_bytes_total counter
+go_memstats_alloc_bytes_total 4.1299208e+07
+# HELP go_memstats_buck_hash_sys_bytes Number of bytes used by the profiling bucket hash table.
+# TYPE go_memstats_buck_hash_sys_bytes gauge
+go_memstats_buck_hash_sys_bytes 1.455313e+06
+# HELP go_memstats_frees_total Total number of frees.
+# TYPE go_memstats_frees_total counter
+go_memstats_frees_total 310222
+# HELP go_memstats_gc_sys_bytes Number of bytes used for garbage collection system metadata.
+# TYPE go_memstats_gc_sys_bytes gauge
+go_memstats_gc_sys_bytes 4.250872e+06
+# HELP go_memstats_heap_alloc_bytes Number of heap bytes allocated and still in use.
+# TYPE go_memstats_heap_alloc_bytes gauge
+go_memstats_heap_alloc_bytes 3.517256e+06
+# HELP go_memstats_heap_idle_bytes Number of heap bytes waiting to be used.
+# TYPE go_memstats_heap_idle_bytes gauge
+go_memstats_heap_idle_bytes 2.646016e+06
+# HELP go_memstats_heap_inuse_bytes Number of heap bytes that are in use.
+# TYPE go_memstats_heap_inuse_bytes gauge
+go_memstats_heap_inuse_bytes 5.316608e+06
+# HELP go_memstats_heap_objects Number of allocated objects.
+# TYPE go_memstats_heap_objects gauge
+go_memstats_heap_objects 21902
+# HELP go_memstats_heap_released_bytes Number of heap bytes released to OS.
+# TYPE go_memstats_heap_released_bytes gauge
+go_memstats_heap_released_bytes 1.581056e+06
+# HELP go_memstats_heap_sys_bytes Number of heap bytes obtained from system.
+# TYPE go_memstats_heap_sys_bytes gauge
+go_memstats_heap_sys_bytes 7.962624e+06
+# HELP go_memstats_last_gc_time_seconds Number of seconds since 1970 of last garbage collection.
+# TYPE go_memstats_last_gc_time_seconds gauge
+go_memstats_last_gc_time_seconds 1.7799752249479141e+09
+# HELP go_memstats_lookups_total Total number of pointer lookups.
+# TYPE go_memstats_lookups_total counter
+go_memstats_lookups_total 0
+# HELP go_memstats_mallocs_total Total number of mallocs.
+# TYPE go_memstats_mallocs_total counter
+go_memstats_mallocs_total 332124
+# HELP go_memstats_mcache_inuse_bytes Number of bytes in use by mcache structures.
+# TYPE go_memstats_mcache_inuse_bytes gauge
+go_memstats_mcache_inuse_bytes 2400
+# HELP go_memstats_mcache_sys_bytes Number of bytes used for mcache structures obtained from system.
+# TYPE go_memstats_mcache_sys_bytes gauge
+go_memstats_mcache_sys_bytes 15600
+# HELP go_memstats_mspan_inuse_bytes Number of bytes in use by mspan structures.
+# TYPE go_memstats_mspan_inuse_bytes gauge
+go_memstats_mspan_inuse_bytes 86184
+# HELP go_memstats_mspan_sys_bytes Number of bytes used for mspan structures obtained from system.
+# TYPE go_memstats_mspan_sys_bytes gauge
+go_memstats_mspan_sys_bytes 97776
+# HELP go_memstats_next_gc_bytes Number of heap bytes when next garbage collection will take place.
+# TYPE go_memstats_next_gc_bytes gauge
+go_memstats_next_gc_bytes 6.451216e+06
+# HELP go_memstats_other_sys_bytes Number of bytes used for other system allocations.
+# TYPE go_memstats_other_sys_bytes gauge
+go_memstats_other_sys_bytes 575583
+# HELP go_memstats_stack_inuse_bytes Number of bytes in use by the stack allocator.
+# TYPE go_memstats_stack_inuse_bytes gauge
+go_memstats_stack_inuse_bytes 425984
+# HELP go_memstats_stack_sys_bytes Number of bytes obtained from system for stack allocator.
+# TYPE go_memstats_stack_sys_bytes gauge
+go_memstats_stack_sys_bytes 425984
+# HELP go_memstats_sys_bytes Number of bytes obtained from system.
+# TYPE go_memstats_sys_bytes gauge
+go_memstats_sys_bytes 1.4783752e+07
+# HELP go_threads Number of OS threads created.
+# TYPE go_threads gauge
+go_threads 7
+# HELP log_messages Total number of log_messages .
+# TYPE log_messages counter
+log_messages{level="info",type="untyped"} 5
+log_messages{level="warning",type="untyped"} 20
+# HELP maas_scrape_duration Scrape Duration
+# TYPE maas_scrape_duration histogram
+maas_scrape_duration_bucket{exporter="genesys_cloud",scraper="trusteebilling",le="0.005"} 0
+maas_scrape_duration_bucket{exporter="genesys_cloud",scraper="trusteebilling",le="0.01"} 0
+maas_scrape_duration_bucket{exporter="genesys_cloud",scraper="trusteebilling",le="0.025"} 0
+maas_scrape_duration_bucket{exporter="genesys_cloud",scraper="trusteebilling",le="0.05"} 0
+maas_scrape_duration_bucket{exporter="genesys_cloud",scraper="trusteebilling",le="0.1"} 0
+maas_scrape_duration_bucket{exporter="genesys_cloud",scraper="trusteebilling",le="0.25"} 0
+maas_scrape_duration_bucket{exporter="genesys_cloud",scraper="trusteebilling",le="0.5"} 0
+maas_scrape_duration_bucket{exporter="genesys_cloud",scraper="trusteebilling",le="1"} 0
+maas_scrape_duration_bucket{exporter="genesys_cloud",scraper="trusteebilling",le="2.5"} 0
+maas_scrape_duration_bucket{exporter="genesys_cloud",scraper="trusteebilling",le="5"} 0
+maas_scrape_duration_bucket{exporter="genesys_cloud",scraper="trusteebilling",le="10"} 1
+maas_scrape_duration_bucket{exporter="genesys_cloud",scraper="trusteebilling",le="+Inf"} 1
+maas_scrape_duration_sum{exporter="genesys_cloud",scraper="trusteebilling"} 7.29552969
+maas_scrape_duration_count{exporter="genesys_cloud",scraper="trusteebilling"} 1
+# HELP maas_scrape_failed_total Total number of failed scrapes
+# TYPE maas_scrape_failed_total counter
+maas_scrape_failed_total{exporter="genesys_cloud",scraper="trusteebilling"} 0
+# HELP maas_scrape_frequency_seconds Scrape frequency
+# TYPE maas_scrape_frequency_seconds gauge
+maas_scrape_frequency_seconds{exporter="genesys_cloud",scraper="trusteebilling"} 3600
+# HELP maas_scrape_last_success_seconds When the last successful scrape was
+# TYPE maas_scrape_last_success_seconds gauge
+maas_scrape_last_success_seconds{exporter="genesys_cloud",scraper="trusteebilling"} 1.7799726780094543e+09
+# HELP maas_scrape_timeout_total Total number of scrapes that have timed out
+# TYPE maas_scrape_timeout_total counter
+maas_scrape_timeout_total{exporter="genesys_cloud",scraper="trusteebilling"} 0
+# HELP maas_scrape_total Total number of scrapes
+# TYPE maas_scrape_total counter
+maas_scrape_total{exporter="genesys_cloud",scraper="trusteebilling"} 1
