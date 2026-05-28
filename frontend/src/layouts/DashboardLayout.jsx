@@ -3,8 +3,8 @@ import { TrendingUp, Activity, AlertTriangle } from 'lucide-react';
 
 const navItems = [
   { to: '/', label: 'Overview', icon: TrendingUp },
-  { to: '/usage', label: 'Token Usage', icon: Activity },
-  { to: '/overages', label: 'Overages', icon: AlertTriangle },
+  { to: '/usage', label: 'Usage', icon: Activity },
+  { to: '/overages', label: 'Needs Attention', icon: AlertTriangle },
 ];
 
 export default function DashboardLayout() {
@@ -14,9 +14,9 @@ export default function DashboardLayout() {
         <aside className="rounded-3xl border border-white/60 bg-white/70 p-6 shadow-soft backdrop-blur">
           <div className="mb-8">
             <p className="text-xs uppercase tracking-[0.3em] text-muted">Genesys Cloud</p>
-            <h1 className="mt-2 text-2xl font-semibold text-ink">Customer Metrics</h1>
+            <h1 className="mt-2 text-2xl font-semibold text-ink">Billing View</h1>
             <p className="mt-2 text-sm text-muted">
-              Clear signals for non-technical teams.
+              A simple view of what is being used and what may cost extra.
             </p>
           </div>
           <nav className="space-y-2">
@@ -48,10 +48,10 @@ export default function DashboardLayout() {
           <div className="rounded-3xl border border-white/60 bg-white/70 p-6 shadow-soft backdrop-blur">
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
-                <p className="text-xs uppercase tracking-[0.3em] text-muted">Billing Insights</p>
-                <h2 className="mt-2 text-3xl font-semibold text-ink">Operational clarity</h2>
+                <p className="text-xs uppercase tracking-[0.3em] text-muted">Billing overview</p>
+                <h2 className="mt-2 text-3xl font-semibold text-ink">Costs at a glance</h2>
                 <p className="mt-2 text-sm text-muted">
-                  Track usage, limits, and overages with simple context.
+                  See included amounts, current usage, and items that need a closer look.
                 </p>
               </div>
               <div className="rounded-2xl border border-slate-200/70 bg-white px-4 py-3 text-sm text-muted">
